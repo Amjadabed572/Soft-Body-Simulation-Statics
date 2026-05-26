@@ -1,6 +1,5 @@
 # Introduction To Animation and Robotics – Assignment 2: Soft Body Simulation
 
-**Name:** Amjad Abd El Rahim
 
 **ID:** 207570227
 
